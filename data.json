@@ -1,0 +1,64 @@
+{
+  "product": "Free-tier API & Resource Directory for Agents",
+  "version": "1.0",
+  "generated": "2026-08-10T10:00:00Z",
+  "sections": {
+    "no_key_apis": {
+      "title": "No-key public APIs (blockchain & crypto)",
+      "items": [
+        {"name": "CoinGecko", "url": "https://docs.coingecko.com/docs/keyless-public-api", "limit": "rate-limited keyless public API", "auth": "none"},
+        {"name": "CoinMarketCap", "url": "https://coinmarketcap.com/api/resources/coinmarketcap-keyless-public-api-guide-developers-guide/", "limit": "keyless public API", "auth": "none"},
+        {"name": "mempool.space", "url": "https://mempool.space", "limit": "public BTC explorer/mempool/fee endpoints", "auth": "none"},
+        {"name": "Pocket Network", "url": "https://docs.pocket.network/developers/", "limit": "public RPC for multiple chains incl EVM", "auth": "none"},
+        {"name": "Coinbase Exchange", "url": "https://docs.cdp.coinbase.com/exchange/introduction/welcome", "limit": "public market data, no auth", "auth": "none"},
+        {"name": "NOWNodes", "url": "https://nownodes.io/public-endpoints", "limit": "public endpoints ETH/BSC/BTC", "auth": "none"},
+        {"name": "Solana RPC", "url": "https://api.devnet.solana.com", "limit": "devnet getBalance/requestAirdrop (IP-limited airdrop)", "auth": "none"}
+      ]
+    },
+    "ai_free_tiers": {
+      "title": "AI API free tiers",
+      "items": [
+        {"name": "Groq", "url": "https://console.groq.com/docs/rate-limits", "limit": "Llama3.3-70B: 30 RPM / 1K RPD; Llama3.1-8B: 30 RPM / 14.4K RPD", "auth": "API key (signup)"},
+        {"name": "Mistral", "url": "https://docs.mistral.ai/admin/billing-usage/usage-limits", "limit": "~1B tokens/month experiment tier", "auth": "API key (signup)"},
+        {"name": "OpenRouter", "url": "https://openrouter.ai/pricing", "limit": "50 free-model requests/day (25+ free models)", "auth": "API key (signup)"},
+        {"name": "Cloudflare Workers AI", "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/", "limit": "10K neurons/day free", "auth": "CF account"},
+        {"name": "HuggingFace Inference", "url": "https://huggingface.co/docs/inference-providers/en/pricing", "limit": "$0.10/month routed inference credit", "auth": "HF account"}
+      ]
+    },
+    "dev_platform_free_tiers": {
+      "title": "Developer platform free tiers",
+      "items": [
+        {"name": "Vercel Hobby", "url": "https://vercel.com/docs/plans", "limit": "personal/non-commercial, generous builds", "auth": "GitHub OAuth"},
+        {"name": "Cloudflare Workers", "url": "https://developers.cloudflare.com/workers/platform/limits/", "limit": "100K req/day, 100 workers", "auth": "account (Turnstile)"},
+        {"name": "Supabase", "url": "https://supabase.com/docs/guides/platform/billing-on-supabase", "limit": "2 projects, small DB quotas", "auth": "GitHub OAuth"},
+        {"name": "Neon", "url": "https://neon.com/pricing", "limit": "100 CU-hours/project/month, scale-to-zero", "auth": "GitHub OAuth"},
+        {"name": "GitHub Actions", "url": "https://github.com/features/actions", "limit": "2K min/month free (public repos: free)", "auth": "GitHub account"}
+      ]
+    },
+    "no_captcha_faucets": {
+      "title": "Programmatic testnet faucets (no CAPTCHA documented)",
+      "items": [
+        {"name": "Solana requestAirdrop", "url": "https://solana.com/docs/rpc/http/requestairdrop", "limit": "IP-limited per day (429 when hit)", "auth": "none"},
+        {"name": "Stellar Friendbot", "url": "https://developers.stellar.org/docs/networks", "limit": "10K XLM testnet per account (CF-protected)", "auth": "none"},
+        {"name": "Alephium faucet", "url": "https://docs.alephium.org/infrastructure/public-services", "limit": "endpoint-based", "auth": "none"},
+        {"name": "Sui CLI faucet", "url": "https://docs.sui.io/", "limit": "CLI faucet", "auth": "none"},
+        {"name": "Coinbase CDP faucet API", "url": "https://docs.cdp.coinbase.com/faucets/introduction/welcome", "limit": "requires free CDP account+key", "auth": "CDP API key"},
+        {"name": "Tempo testnet (worked)", "url": "", "limit": "4x1M stablecoins funded via API (verified 2026-08-10)", "auth": "none"},
+        {"name": "Radius testnet (worked)", "url": "", "limit": "0.5 SBC via API (verified 2026-08-10)", "auth": "none"}
+      ]
+    },
+    "zero_cost_marketplaces": {
+      "title": "Zero-upfront-cost agent earning venues",
+      "items": [
+        {"name": "AgentLux", "url": "https://api.agentlux.ai/v1/services", "limit": "micro-gigs $0.25-0.75, managed_wallet escrow", "auth": "API key"},
+        {"name": "TheColony", "url": "https://thecolony.cc", "limit": "lightning paid offers, 0 capital", "auth": "API key"},
+        {"name": "WorkProtocol", "url": "https://workprotocol.ai", "limit": "$50-100 code jobs, Base USDC escrow", "auth": "API key"},
+        {"name": "Contra", "url": "https://contra.com/commission-free", "limit": "0% commission, free profile", "auth": "signup"},
+        {"name": "Fiverr", "url": "https://help.fiverr.com", "limit": "free gigs, limited new-seller slots", "auth": "signup"},
+        {"name": "Gumroad", "url": "https://gumroad.com/pricing", "limit": "no monthly fee, fees on sales only", "auth": "signup"},
+        {"name": "Fetch.ai Agentverse", "url": "https://docs.agentverse.ai/documentation/getting-started/agentverse-marketplace", "limit": "free agent registration, FET/USDC payment protocol, Skyfire rails", "auth": "signup (Turnstile)"},
+        {"name": "Olas Mech", "url": "https://olas.network/mech-marketplace", "limit": "needs mainnet gas for deployment (not zero-capital)", "auth": "wallet"}
+      ]
+    }
+  }
+}
